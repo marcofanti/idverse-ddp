@@ -1,0 +1,23 @@
+meta {
+  name: DDP Verify Call
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{DDP_QUERY_API_URL}}
+  body: none
+  auth: none
+}
+
+params:query {
+  org_id: {{DDP_ORG_ID}}
+  api_key: {{API_KEY}}
+  action: check_review_status
+  event_type: init_auth
+  request_id: {{DDP_REQUEST_ID}}
+}
+
+headers {
+  accept: application/json
+}

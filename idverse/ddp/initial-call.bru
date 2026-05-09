@@ -1,0 +1,33 @@
+meta {
+  name: DDP Initial Call
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{DDP_API_URL}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  accept: application/json
+}
+
+body:json {
+  {
+    "org_id": "{{DDP_ORG_ID}}",
+    "api_key": "{{API_KEY}}",
+    "session_id": "{{DDP_SESSION_ID}}",
+    "policy": "{{DDP_POLICY}}",
+    "service_type": "{{DDP_SERVICE_TYPE}}",
+    "account_first_name": "{{DDP_ACCOUNT_FIRST_NAME}}",
+    "account_last_name": "{{DDP_ACCOUNT_LAST_NAME}}",
+    "account_country_code": "{{DDP_ACCOUNT_COUNTRY_CODE}}",
+    "account_telephone": "{{DDP_ACCOUNT_TELEPHONE}}",
+    "event_type": "transaction_other",
+    "output_format": "{{DDP_OUTPUT_FORMAT}}",
+    "account_email": "{{DDP_ACCOUNT_EMAIL}}"
+  }
+}
